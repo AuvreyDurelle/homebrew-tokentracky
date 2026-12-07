@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "tokentracky" do
-  version "0.4.0"
-  sha256 "401c1b25bb39f3920356b434a6441168833ce968b4addd4c360bf6063faf672b"
+  version "0.4.2"
+  sha256 "83d098cf338d3a426ebdd7c8dcb9c8bcbfcba4269eb8b1b4b1217d3f11d5d9a1"
 
   url "https://github.com/AuvreyDurelle/tokentracky/releases/download/v#{version}/tokentracky-#{version}-macos-arm64.dmg"
   name "Tokentracky"

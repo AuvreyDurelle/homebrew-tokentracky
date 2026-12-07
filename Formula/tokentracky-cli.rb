@@ -5,14 +5,14 @@
 class TokentrackyCli < Formula
   desc "Local AI coding token tracker and leaderboard CLI"
   homepage "https://github.com/AuvreyDurelle/tokentracky"
-  url "https://github.com/AuvreyDurelle/tokentracky/releases/download/v0.4.0/tokentracky-0.4.0-macos-arm64"
-  sha256 "ec5d7f53bf395861014a3489f68feb99fc2fb43f36b25796df0774c84f80c59a"
+  url "https://github.com/AuvreyDurelle/tokentracky/releases/download/v0.4.2/tokentracky-0.4.2-macos-arm64"
+  sha256 "c47d215e442709a1d85ad4ef9a4e8a16cc8441c37fde9370868d96096efbfea6"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
 
   def install
-    bin.install "tokentracky-0.4.0-macos-arm64" => "tokentracky"
+    bin.install "tokentracky-0.4.2-macos-arm64" => "tokentracky"
   end
 
   test do
